@@ -1,0 +1,167 @@
+[
+    {
+        "isbn": "978-8535914849",
+        "titulo": "123124142",
+        "autor": "a",
+        "genero": "",
+        "ano_publicacao": "",
+        "editora": "",
+        "paginas": "",
+        "status": "",
+        "localizacao": ""
+    },
+    {
+        "ano_publicacao": 1896,
+        "autor": "Charles Sheddon",
+        "editora": "Companhia das Letras",
+        "genero": "Romance",
+        "isbn": "978-6559882403",
+        "localizacao": "Estante A1, Prateleira 2",
+        "paginas": 416,
+        "status": "disponivel",
+        "titulo": "Em Seus Passos que Faria Jesus?"
+    },
+    {
+        "ano_publicacao": 1945,
+        "autor": "George Orwell",
+        "editora": "Companhia das Letras",
+        "genero": "Distopia",
+        "isbn": "978-8535909555",
+        "localizacao": "Estante A1, Prateleira 2",
+        "paginas": 416,
+        "status": "disponivel",
+        "titulo": "A revolução dos Bichos"
+    },
+    {
+        "ano_publicacao": 1945,
+        "autor": "George Orwell",
+        "editora": "Companhia das Letras",
+        "genero": "Distopia",
+        "isbn": "978-85359095XX",
+        "localizacao": "Estante A1, Prateleira 2",
+        "paginas": 416,
+        "status": "disponivel",
+        "titulo": "A revolução dos Bichos"
+    },
+    {
+        "isbn": "978-65598824XY",
+        "titulo": "Em Seus Passos que Faria Jesus?",
+        "autor": "Charles Sheddon",
+        "genero": "Romance",
+        "ano_publicacao": "1896",
+        "editora": "Companhia das Letras",
+        "paginas": "416",
+        "status": "disponivel",
+        "localizacao": "Estante A1, Prateleira 2"
+    },
+    {
+        "isbn": "978-655988XXX",
+        "titulo": "qualquer coisa",
+        "autor": "Qualquer Um",
+        "genero": "Qualquer",
+        "ano_publicacao": "2026",
+        "editora": "Quaisquer",
+        "paginas": "100",
+        "status": "disponivel",
+        "localizacao": "qualquer lugar"
+    },
+    {
+        "isbn": "wqeqeqeqeq",
+        "titulo": "adadadadadada",
+        "autor": "dadadadad",
+        "genero": "adadadadada",
+        "ano_publicacao": "2019",
+        "editora": "adasdadasdadad",
+        "paginas": "12",
+        "status": "adadsadada",
+        "localizacao": "dadadasdada"
+    },
+    {
+        "isbn": "202020",
+        "titulo": "Jorge é bonito",
+        "autor": "202020",
+        "genero": "202020",
+        "ano_publicacao": "202020",
+        "editora": "202020",
+        "paginas": "202020",
+        "status": "202020",
+        "localizacao": "202020"
+    },
+    {
+        "isbn": "123",
+        "titulo": "123123",
+        "autor": "123",
+        "genero": "12421",
+        "ano_publicacao": "4214",
+        "editora": "4214",
+        "paginas": "212141",
+        "status": "142",
+        "localizacao": "4124"
+    },
+    {
+        "isbn": "321312",
+        "titulo": "123",
+        "autor": "2312",
+        "genero": "123131231231",
+        "ano_publicacao": "213",
+        "editora": "12321",
+        "paginas": "41",
+        "status": "24152",
+        "localizacao": "512512"
+    },
+    {
+        "isbn": "manipula_livros",
+        "titulo": "manipula_livros",
+        "autor": "manipula_livros",
+        "genero": "manipula_livros",
+        "ano_publicacao": "manipula_livros",
+        "editora": "manipula_livros",
+        "paginas": "manipula_livromanipula_livross",
+        "status": "manipula_livros",
+        "localizacao": "manipula_livros"
+    },
+    {
+        "isbn": "123213",
+        "titulo": "2123",
+        "autor": "124124",
+        "genero": "14123",
+        "ano_publicacao": "2131243",
+        "editora": "12512512",
+        "paginas": "1231215",
+        "status": "1512514124",
+        "localizacao": "manipula_livros"
+    },
+    {
+        "isbn": "12421",
+        "titulo": "214124",
+        "autor": "521521",
+        "genero": "521521",
+        "ano_publicacao": "521512",
+        "editora": "12512",
+        "paginas": "152151",
+        "status": "51521",
+        "localizacao": "51251"
+    },
+    {
+        "isbn": "1241256216125612",
+        "titulo": "214124",
+        "autor": "521521",
+        "genero": "521521",
+        "ano_publicacao": "521512",
+        "editora": "12512",
+        "paginas": "152151",
+        "status": "51521",
+        "localizacao": "51251"
+    },
+    {
+        "isbn": "12412562161256125",
+        "titulo": "214124",
+        "autor": "521521",
+        "genero": "521521",
+        "ano_publicacao": "521512",
+        "editora": "12512",
+        "paginas": "152151",
+        "status": "51521",
+        "localizacao": "51251"
+    }
+]
